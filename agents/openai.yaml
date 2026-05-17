@@ -1,0 +1,5 @@
+interface:
+  display_name: "Web Data Visualization"
+  short_description: "Product-native web data visuals"
+  default_prompt: "Use $web-data-visualization to create or refine a product-native web data visualization."
+  brand_color: "#7C9FF5"
