@@ -2,6 +2,15 @@
 
 Use this before merging or publishing a web data visualization.
 
+## MVP Preview First
+
+- Confirm the local MVP scope before production integration.
+- Build the smallest preview that demonstrates layout, visual encodings, hover/focus feedback, and responsive behavior.
+- Use real data or schema-faithful fixtures; label fixtures clearly.
+- Start a local dev/static server when the page needs fetches, modules, or routing.
+- Give the user the local preview URL and wait for direction when the visual direction is subjective.
+- After approval, port the MVP into the target app using its existing component and styling patterns.
+
 ## Data Integrity
 
 - Confirm the source files/endpoints and field meanings.
@@ -19,7 +28,7 @@ Use this before merging or publishing a web data visualization.
 
 ## Interaction
 
-- Hover/focus feedback exists for marks, cards, bars, and canvas/SVG points.
+- Hover/focus feedback exists for marks, cards, bars, and canvas/SVG points if requested or useful for interpreting the chart.
 - Tooltip text is specific, concise, and includes exact numbers.
 - Filter changes update all dependent charts consistently.
 - Click targets have predictable outcomes and no accidental navigation.

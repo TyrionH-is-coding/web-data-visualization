@@ -2,6 +2,35 @@
 
 Use this reference to choose data presentation and motion patterns.
 
+## Briefing Questions
+
+Ask only the questions needed to remove real ambiguity. For a broad request, confirm:
+
+- Which page, workflow, or audience is this for?
+- What data categories exist, and which are most important?
+- Should the first output be a local MVP preview, direct integration, or a design-only plan?
+- Should hover/focus feedback show exact values, explanatory definitions, or both?
+- Which interactions matter: filter, sort, drilldown, compare, pin, replay, export?
+- Are there visual constraints from the existing product: dark/light mode, colors, density, chart library, accessibility?
+
+If the user does not know the answers, propose defaults and continue.
+
+## Data Category Mapping
+
+Use this table as a starting point when proposing an MVP:
+
+| Data category | Good defaults | Optional upgrades |
+|---|---|---|
+| Headline totals | KPI cards, count-up, freshness label | Sparkline, reliability badge, comparison delta |
+| Rates and ratios | Bullet chart, compact bar, numerator/denominator | Confidence or sample-size indicator |
+| Rankings | Sortable bar table | Rank morph animation, dimension tabs |
+| Time series | Line or area chart | Brush/zoom, event annotations, replay draw |
+| Event logs | Timeline, stepper, grouped list | State transition animation, filter chips |
+| Distributions | Histogram, scatter, density/binned view | Outlier labels, hover nearest point |
+| Relationships | Matrix, grouped graph, linked cards | Hover connected records, focus mode |
+| Geospatial | Symbol map or choropleth | Region drilldown, cluster summary |
+| Entity detail | Scorecard, metric cards, profile matrix | Side panel, pinned comparison |
+
 ## Surface Types
 
 | Surface | Use When | Strong Pattern | Interaction |
@@ -36,6 +65,15 @@ Every tooltip should answer:
 - What is the denominator or sample size?
 - What context produced it: date, filter, entity, event, or phase?
 - What color/position/size means, if not obvious?
+
+Tooltip modes:
+
+- **Exact value**: show value, denominator, date/filter, entity.
+- **Definition**: explain what the metric means and how it is calculated.
+- **Diagnostic**: show why a value is high/low, changed, or flagged.
+- **Navigation**: show what clicking will do.
+
+For MVPs, implement exact-value tooltips first unless the user asks otherwise.
 
 Examples:
 
